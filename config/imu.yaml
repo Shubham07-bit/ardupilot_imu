@@ -1,0 +1,13 @@
+imu:
+  message_id: 105          # HIGHRES_IMU
+  rate_hz: 200
+
+mavlink:
+  connection: "/dev/ttyACM0"
+  baudrate: 115200
+
+frame_id: "imu_link"
+
+timestamp:
+  mode: "mavlink"         # options: ros | mavlink | mavlink_offset
+  offset_sec: 0.0         # used only if mode = mavlink_offset

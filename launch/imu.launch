@@ -1,0 +1,9 @@
+<launch>
+  <node pkg="ardupilot_imu"
+        type="ardupilot_imu_node.py"
+        name="ardupilot_imu"
+        output="screen">
+
+    <rosparam file="$(find ardupilot_imu)/config/imu.yaml" command="load"/>
+  </node>
+</launch>

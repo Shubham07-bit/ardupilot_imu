@@ -1,0 +1,24 @@
+# Build and devel directories
+build/
+devel/
+
+# IDE directories
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# ROS
+*.bag
+*.bagidx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Dependencies
+.catkin_tools/
